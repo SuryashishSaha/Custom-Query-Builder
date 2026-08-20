@@ -12,7 +12,6 @@ public class Main {
                 .select("u.name", "SUM(o.amount)")
                 .build();
 
-        System.out.println(q4);
-            }
+    }
 }
 
